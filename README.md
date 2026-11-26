@@ -1,8 +1,9 @@
 **Semantic Priority Navigation for Energy-Aware Mining Robots**
 
 This repository contains the code, configurations, and resources
-supporting the research paper "SemanticPriority Navigation for
-EnergyAware Mining Robots in ROS" (to be published). It implements a
+supporting the research paper: Urrea, C.; Valencia-Aragón, K.; Kern, J.
+"Semantic Priority Navigation for Energy-Aware Mining Robots". *Systems*
+**2025**, *13*(9), 799. https://doi.org/10.3390/systems13090799. It implements a
 prioritized semantic navigation framework for Husky robots in mining
 environments using ROS and Gazebo simulations, focusing on perception
 (CNN detection, LiDAR segmentation, semantic fusion) and navigation
